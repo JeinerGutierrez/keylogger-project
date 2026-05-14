@@ -1,0 +1,14 @@
+# Ignorar el archivo con las credenciales
+.env
+
+# Ignorar la carpeta que crea PyInstaller
+build/
+dist/
+*.spec
+
+# Ignorar los archivos de log que genera el script
+*.txt
+
+# Ignorar archivos de Python
+__pycache__/
+*.pyc
